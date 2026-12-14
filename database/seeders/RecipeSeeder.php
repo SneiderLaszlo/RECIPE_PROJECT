@@ -166,7 +166,6 @@ class RecipeSeeder extends Seeder
                 );
             }
 
-            // Lépések
             foreach ($data['steps'] as $index => $text) {
                 $recipe->steps()->create([
                     'step_number' => $index + 1,
